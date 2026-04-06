@@ -5,6 +5,10 @@ app_description = "Cafe management system where orders and payments done"
 app_email = "srushti@gmail.com"
 app_license = "mit"
 
+doctype_js = {
+    "Orders": "cafe_app/doctype/orders/orders.js"
+}
+
 # Apps
 # ------------------
 
