@@ -5,7 +5,10 @@
  "doctype": "DocType",
  "engine": "InnoDB",
  "field_order": [
-  "customer",
+  "first_name",
+  "middle_name",
+  "last_name",
+  "full_name",
   "mobile_no",
   "order_time",
   "items",
@@ -16,14 +19,6 @@
   "amended_from"
  ],
  "fields": [
-  {
-   "fieldname": "customer",
-   "fieldtype": "Link",
-   "in_list_view": 1,
-   "label": "Customer",
-   "options": "Customer",
-   "reqd": 1
-  },
   {
    "fieldname": "order_time",
    "fieldtype": "Datetime",
@@ -50,20 +45,46 @@
    "label": "Estimated Time"
   },
   {
+   "default": "Pending",
    "fieldname": "status",
    "fieldtype": "Select",
    "label": "Status",
-   "options": "\nPending\nPreparing\nCancelled\nReady\nCompleted",
+   "options": "\nPending\nPreparing\nReady\nCompleted\nCancelled",
    "reqd": 1
   },
   {
    "fieldname": "mobile_no",
    "fieldtype": "Phone",
-   "label": "mobile_no"
+   "in_list_view": 1,
+   "label": "Mobile_no"
   },
   {
    "fieldname": "column_break_uclw",
    "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "middle_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Middle Name"
+  },
+  {
+   "fieldname": "last_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Last Name"
+  },
+  {
+   "fieldname": "first_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "First Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "full_name",
+   "fieldtype": "Data",
+   "label": "Full Name"
   },
   {
    "fieldname": "amended_from",
@@ -80,7 +101,7 @@
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2026-04-01 16:00:01.354705",
+ "modified": "2026-04-06 12:13:44.104762",
  "modified_by": "Administrator",
  "module": "Cafe App",
  "name": "Orders",
